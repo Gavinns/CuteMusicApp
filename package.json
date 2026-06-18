@@ -37,6 +37,7 @@
   "build": {
     "appId": "com.codedbycupidity.cutemusicapp",
     "productName": "Gavinn Music",
+    "compression": "maximum", 
     "files": [
       "dist/**/*",
       "electron/**/*",
@@ -66,9 +67,9 @@
       "category": "public.app-category.music",
       "icon": "assets/red/icon.png"
     },
-    "win": {
-      "target": "nsis",
-      "icon": "assets/red/icon.png"
+   "win": {
+     "target": "nsis",
+     "icon": "assets/red/icon.png"
     },
     "linux": {
       "target": "AppImage",
